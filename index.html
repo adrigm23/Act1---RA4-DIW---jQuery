@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica jQuery - Task Master</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>Mi Gestor de Tareas</h1>
+    
+    <div id="contenedor-formulario">
+        <input type="text" id="nueva-tarea" placeholder="Escribe una tarea (mín. 4 caracteres)">
+        <select id="prioridad">
+            <option value="">Selecciona prioridad</option>
+            <option value="normal">Normal</option>
+            <option value="urgente">Urgente</option>
+        </select>
+        <button id="btn-agregar" disabled>Agregar Tarea</button>
+    </div>
+
+    <p id="mensaje-exito">¡Tarea añadida correctamente!</p>
+
+    <h3>Lista de Tareas</h3>
+    <ul id="lista-tareas">
+        <li>Aprender selectores jQuery <button class="btn-borrar">Eliminar</button></li>
+    </ul>
+
+    <button id="btn-vaciar">Vaciar toda la lista</button>
+
+    <hr>
+<section id="seccion-contacto">
+    <h2>Formulario de Contacto Académico</h2>
+    <form name="contacto" id="contacto" method="post">
+        <div class="campo">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre...">
+        </div>
+        
+        <div class="campo">
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos...">
+        </div>
+
+        <div class="campo">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="correo@ejemplo.com">
+        </div>
+
+        <div class="campo">
+            <label for="edad">Rango de Edad:</label>
+            <select id="edad" name="edad">
+                <option value="">Seleccione...</option>
+                <option value="18-25">18 a 25 años</option>
+                <option value="26-40">26 a 40 años</option>
+                <option value="+40">Más de 40</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="comentario">Comentario (mín. 13 caracteres):</label>
+            <textarea id="comentario" name="comentario" rows="4"></textarea>
+        </div>
+
+        <div class="campo-row">
+            <input type="checkbox" id="legal" name="legal">
+            <label for="legal">Acepto los términos y condiciones</label>
+        </div>
+
+        <div class="campo">
+            <label>¿Quiere recibir nuestro boletín?</label>
+            <div class="radio-group">
+                <input type="radio" id="bol-si" name="boletin" value="si">
+                <label for="bol-si">Sí</label>
+                <input type="radio" id="bol-no" name="boletin" value="no">
+                <label for="bol-no">No</label>
+            </div>
+        </div>
+
+        <button type="submit" class="submit" id="btn-enviar-form" disabled>Enviar Formulario</button>
+    </form>
+</section>
+
+</body>
+</html>
